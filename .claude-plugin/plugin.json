@@ -1,0 +1,1 @@
+{ "name": "beeline", "version": "0.1.0", "description": "BeeLine-style color gradient on assistant prose, toggled with /beeline", "types": "./types/index.d.ts" }

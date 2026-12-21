@@ -1,0 +1,16 @@
+{
+  "name": "barn-claude-beeline",
+  "owner": {
+    "name": "Andreas Langenhagen"
+  },
+  "metadata": {
+    "description": "Marketplace for the beeline plugin, so it installs straight from this repository"
+  },
+  "plugins": [
+    {
+      "name": "beeline",
+      "source": "./",
+      "description": "BeeLine-style color gradient on assistant prose, toggled with /beeline"
+    }
+  ]
+}
